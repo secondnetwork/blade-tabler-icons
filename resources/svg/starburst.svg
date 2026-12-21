@@ -1,0 +1,15 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  class="icon icon-tabler icons-tabler-outline icon-tabler-starburst"
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M12 3l1.837 4.565l4.527 -1.929l-1.929 4.527l4.565 1.837l-4.565 1.837l1.929 4.527l-4.527 -1.929l-1.837 4.565l-1.837 -4.565l-4.527 1.929l1.929 -4.527l-4.565 -1.837l4.565 -1.837l-1.929 -4.527l4.527 1.929l1.837 -4.565" />
+</svg>
